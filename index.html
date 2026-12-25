@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pageloom — The Global Digital Playground</title>
+  <title>Pageloom — Indian Leader Biographies & Digital eBooks</title>
+  <meta name="description" content="Original biographies and concise eBooks of great Indian leaders including Mahatma Gandhi, Dr. B.R. Ambedkar, and Dr. A.P.J. Abdul Kalam. Read free blogs and download study-ready PDFs." />
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -32,7 +33,6 @@
       overflow-x: hidden;
     }
 
-    /* Navbar */
     .navbar {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
@@ -60,12 +60,7 @@
       font-size: 1.25rem;
       letter-spacing: -0.02em;
     }
-    .brand-logo {
-      width: 34px;
-      height: 34px;
-      object-fit: contain;
-      border-radius: 8px;
-    }
+    .brand-logo { width: 34px; height: 34px; object-fit: contain; border-radius: 8px; }
     .nav-links { display: flex; gap: 22px; flex-wrap: wrap; align-items: center; }
     .nav-links a {
       text-decoration: none;
@@ -75,7 +70,6 @@
       cursor: pointer;
     }
     .nav-links a:hover { color: var(--purple); }
-
     .nav-actions { display: flex; align-items: center; gap: 12px; }
     .search-box {
       padding: 8px 14px;
@@ -100,14 +94,8 @@
     }
     .btn-freebies:hover { background: var(--ink); color: #fff; }
 
-    /* Container */
-    .container {
-      max-width: 1220px;
-      margin: 0 auto;
-      padding: 28px 20px 56px;
-    }
+    .container { max-width: 1220px; margin: 0 auto; padding: 28px 20px 56px; }
 
-    /* Hero Section */
     .hero-grid {
       display: grid;
       grid-template-columns: 2.15fr 1fr;
@@ -125,9 +113,9 @@
       border: 1px solid var(--border);
     }
     .hero-main h1 {
-      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      font-size: clamp(2.1rem, 4vw, 3.1rem);
       font-weight: 800;
-      line-height: 1.06;
+      line-height: 1.08;
       letter-spacing: -0.03em;
       color: var(--ink);
       margin-bottom: 16px;
@@ -137,7 +125,7 @@
       font-size: 1.02rem;
       font-weight: 600;
       color: var(--muted);
-      max-width: 580px;
+      max-width: 590px;
       margin-bottom: 20px;
     }
     .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
@@ -170,7 +158,6 @@
     .btn-outline { background: #fff; color: var(--ink); border: 1.8px solid var(--ink); }
     .btn-white { background: #fff; color: var(--ink); width: 100%; }
 
-    /* Featured Coral Card */
     .hero-featured {
       background: var(--coral-grad);
       border-radius: var(--radius);
@@ -194,9 +181,9 @@
       margin-bottom: 14px;
     }
     .hero-featured h2 {
-      font-size: 1.75rem;
+      font-size: 1.65rem;
       font-weight: 800;
-      line-height: 1.12;
+      line-height: 1.14;
       margin-bottom: 10px;
       text-transform: uppercase;
     }
@@ -207,22 +194,38 @@
       margin-bottom: 18px;
     }
     .featured-price { font-size: 1.35rem; font-weight: 800; margin-bottom: 6px; }
-    .rating { font-size: 0.88rem; font-weight: 800; margin-bottom: 18px; }
+    .featured-meta { font-size: 0.85rem; font-weight: 800; margin-bottom: 18px; }
 
-    /* Section Headers */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
     .section-title {
       font-size: 0.95rem;
       font-weight: 800;
       letter-spacing: 0.05em;
       text-transform: uppercase;
       color: var(--ink);
-      margin: 12px 0 18px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
+    }
+    .live-badge {
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #E7F9EE;
+      color: #0E6B38;
+      border: 1px solid #BCE9CD;
+    }
+    .live-badge.offline {
+      background: #FFF4E5;
+      color: #9A5500;
+      border-color: #FFD9A8;
     }
 
-    /* Category / Store Grid */
     .category-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
@@ -236,22 +239,21 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      min-height: 210px;
+      min-height: 220px;
     }
     .card-cyan { background: var(--cyan-grad); color: var(--ink); }
     .card-purple { background: var(--purple-grad); color: #FFFFFF; }
     .card-yellow { background: var(--yellow-grad); color: var(--ink); }
     .card-coral { background: var(--coral-grad); color: var(--ink); }
-
-    .cat-label { font-size: 0.78rem; font-weight: 700; opacity: 0.9; margin-bottom: 6px; }
+    .cat-label { font-size: 0.78rem; font-weight: 800; opacity: 0.92; margin-bottom: 6px; text-transform: uppercase; }
     .cat-card h3 {
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       font-weight: 800;
-      line-height: 1.2;
+      line-height: 1.22;
       text-transform: uppercase;
       margin-bottom: 6px;
     }
-    .cat-desc { font-size: 0.85rem; font-weight: 600; opacity: 0.9; margin-bottom: 20px; }
+    .cat-desc { font-size: 0.85rem; font-weight: 600; opacity: 0.94; margin-bottom: 20px; }
     .cat-footer {
       display: flex;
       align-items: center;
@@ -267,13 +269,11 @@
       border-radius: 999px;
       font-size: 0.78rem;
       font-weight: 800;
-      text-decoration: none;
       cursor: pointer;
       border: none;
       white-space: nowrap;
     }
 
-    /* Blog Controls */
     .blog-controls {
       display: flex;
       flex-wrap: wrap;
@@ -293,9 +293,7 @@
       font-size: 0.82rem;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.15s ease;
     }
-    .filter-btn:hover { border-color: var(--ink); }
     .filter-btn.active { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
     .blog-search {
       padding: 9px 15px;
@@ -308,7 +306,6 @@
       color: var(--ink);
     }
 
-    /* Blog Grid */
     .blog-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -340,18 +337,22 @@
       margin-bottom: 10px;
     }
     .blog-card h3 {
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       font-weight: 800;
       color: var(--ink);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       line-height: 1.35;
     }
+    .blog-excerpt {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
     .blog-meta { font-size: 0.8rem; font-weight: 700; color: var(--muted); }
-
     .load-more-wrap { text-align: center; margin-top: 28px; }
     .blog-count { font-size: 0.82rem; font-weight: 700; color: var(--muted); margin-bottom: 12px; }
 
-    /* Bottom Ticker */
     .ticker {
       background: var(--ink);
       color: #FFFFFF;
@@ -362,8 +363,6 @@
       letter-spacing: 0.04em;
     }
     .ticker span { color: #FFD43B; }
-
-    /* Footer + Social Icons */
     .site-footer {
       background: var(--surface);
       border-top: 1px solid var(--border);
@@ -387,22 +386,11 @@
       font-weight: 600;
       color: var(--muted);
     }
-    .footer-left a {
-      color: var(--ink);
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-    }
+    .footer-left a { color: var(--ink); font-weight: 700; text-decoration: none; cursor: pointer; }
     .footer-left a:hover { color: var(--purple); }
-
-    .social-icons {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .social-icons { display: flex; align-items: center; gap: 10px; }
     .social-icon {
-      width: 38px;
-      height: 38px;
+      width: 38px; height: 38px;
       border-radius: 999px;
       border: 1.5px solid var(--border);
       background: var(--bg);
@@ -413,15 +401,9 @@
       text-decoration: none;
       transition: all 0.15s ease;
     }
-    .social-icon:hover {
-      background: var(--ink);
-      color: #FFFFFF;
-      border-color: var(--ink);
-      transform: translateY(-2px);
-    }
+    .social-icon:hover { background: var(--ink); color: #FFFFFF; border-color: var(--ink); transform: translateY(-2px); }
     .social-icon svg { width: 18px; height: 18px; fill: currentColor; }
 
-    /* Modal */
     .modal-overlay {
       display: none;
       position: fixed;
@@ -436,19 +418,14 @@
     .modal-box {
       background: #FFFFFF;
       border-radius: 20px;
-      max-width: 640px;
+      max-width: 660px;
       width: 100%;
-      max-height: 85vh;
+      max-height: 86vh;
       overflow-y: auto;
       padding: 28px;
       box-shadow: 0 20px 50px rgba(0,0,0,0.25);
     }
-    .modal-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-    }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
     .close-btn {
       background: #F3F4F6;
       border: none;
@@ -458,12 +435,16 @@
       cursor: pointer;
     }
     #modalContent p { margin-bottom: 14px; }
+    #modalContent ul { margin: 8px 0 16px 20px; }
+    #modalContent li { margin-bottom: 6px; }
     .share-bar {
       margin-top: 20px;
       padding-top: 16px;
       border-top: 1px solid var(--border);
       display: flex;
+      gap: 10px;
       justify-content: flex-end;
+      flex-wrap: wrap;
     }
 
     @media (max-width: 860px) {
@@ -476,7 +457,6 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
   <header class="navbar">
     <div class="nav-inner">
       <a href="#" class="brand">
@@ -484,101 +464,90 @@
         PAGELOOM
       </a>
       <nav class="nav-links">
-        <a href="#store">Games</a>
-        <a href="#store">Apps & Utilities</a>
-        <a href="#store">eBooks & Notes</a>
-        <a href="#store">Templates</a>
-        <a href="#blog">Blog</a>
-        <a onclick="openAboutModal()">About</a>
+        <a href="#store">eBooks</a>
+        <a href="#blog">Biographies</a>
+        <a href="#store">Bundles</a>
+        <a id="aboutNavBtn">About</a>
       </nav>
       <div class="nav-actions">
-        <input type="text" id="searchInput" class="search-box" placeholder="Search store..." onkeyup="filterProducts()" />
-        <a href="#blog" class="btn-freebies">⚡ GET FREEBIES</a>
+        <input type="text" id="searchInput" class="search-box" placeholder="Search eBooks..." />
+        <a href="#blog" class="btn-freebies">READ FREE</a>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <!-- HERO BENTO -->
     <section class="hero-grid">
       <div class="hero-main">
-        <h1>The Global Digital<br>Playground.</h1>
-        <p>Instant Android games, school & utility apps, exam notes, eBooks, and ready-to-use creative templates. Zero subscription. Pay once, download instantly.</p>
+        <h1>Stories That<br>Shaped India.</h1>
+        <p>Original, easy-to-read biographies and downloadable eBooks on India's greatest thinkers, reformers, and scientists. Read concise articles free or download complete PDF editions for study and inspiration.</p>
         <div class="pill-row">
-          <span class="pill">🎮 Micro Games</span>
-          <span class="pill">📱 School & Utility Apps</span>
-          <span class="pill">📚 Study Notes</span>
-          <span class="pill">🎨 Premium Templates</span>
+          <span class="pill">Mahatma Gandhi</span>
+          <span class="pill">Dr. B.R. Ambedkar</span>
+          <span class="pill">Dr. A.P.J. Abdul Kalam</span>
+          <span class="pill">Instant PDF Editions</span>
         </div>
         <div class="cta-row">
-          <a href="#store" class="btn btn-primary">EXPLORE DIGITAL STORE ↗</a>
-          <a href="#blog" class="btn btn-outline">READ THE BLOG</a>
+          <a href="#store" class="btn btn-primary">EXPLORE eBOOKS ↗</a>
+          <a href="#blog" class="btn btn-outline">READ BIOGRAPHIES</a>
         </div>
       </div>
 
       <div class="hero-featured">
         <div>
-          <span class="badge-light">🔥 Popular Release</span>
-          <h2>Student Management Suite</h2>
-          <p>Ready-to-run school, fee & library management utility tool + complete setup documentation.</p>
-          <div class="featured-price">$9.99 / ₹799</div>
-          <div class="rating">★★★★★ (4.9)</div>
+          <span class="badge-light">Bundle Deal</span>
+          <h2>Icons of Modern India: 3-in-1 Pack</h2>
+          <p>Original mini-biographies covering Mahatma Gandhi, Dr. B.R. Ambedkar &amp; Dr. A.P.J. Abdul Kalam + quick timeline revision sheet.</p>
+          <div class="featured-price">₹199 / $3.99</div>
+          <div class="featured-meta">110+ Pages • Study-Friendly PDF</div>
         </div>
-        <button class="btn btn-white" onclick="openBuyModal('Student Management Suite', '$9.99 / ₹799', 'https://razorpay.com', 'https://payhip.com')">
-          Get Utility App ↗
-        </button>
+        <button class="btn btn-white" id="featuredBuyBtn">Get Bundle PDF ↗</button>
       </div>
     </section>
 
-    <!-- EXPLORE BY CATEGORY -->
-    <div class="section-title" id="store">⚡ EXPLORE BY CATEGORY</div>
+    <div class="section-head" id="store">
+      <div class="section-title">Featured eBooks &amp; Study Capsules</div>
+      <span class="live-badge offline" id="syncStatus">Starter Preview</span>
+    </div>
     <section class="category-grid" id="storeGrid"></section>
 
-    <!-- BLOG SECTION -->
-    <div class="section-title" id="blog">📖 READ THE LOOM / LATEST ARTICLES</div>
+    <div class="section-head" id="blog">
+      <div class="section-title">Read the Loom / Indian Leader Biographies</div>
+    </div>
     <div class="blog-controls">
       <div class="filter-tabs" id="blogFilterTabs"></div>
-      <input type="text" id="blogSearchInput" class="blog-search" placeholder="Search articles..." onkeyup="handleBlogSearch()" />
+      <input type="text" id="blogSearchInput" class="blog-search" placeholder="Search leader or topic..." />
     </div>
     <section class="blog-grid" id="blogGrid"></section>
     <div class="load-more-wrap" id="loadMoreWrap"></div>
   </main>
 
-  <!-- TICKER -->
   <div class="ticker">
-    <span>★</span> INSTANT GLOBAL ACCESS &nbsp;•&nbsp; ZERO ACCOUNT REQUIRED &nbsp;•&nbsp; PAY VIA UPI, PAYPAL & CARDS &nbsp;•&nbsp; BUILT FOR GLOBAL LEARNERS <span>★</span>
+    <span>★</span> ORIGINAL BIOGRAPHIES &nbsp;•&nbsp; ZERO SUBSCRIPTION &nbsp;•&nbsp; INSTANT PDF DOWNLOAD &nbsp;•&nbsp; UPI, PAYPAL &amp; GLOBAL CARDS <span>★</span>
   </div>
 
-  <!-- FOOTER WITH STANDARD SOCIAL ICONS -->
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-left">
         <span>© 2026 <strong>Pageloom</strong></span>
         <span>•</span>
-        <a onclick="openAboutModal()">About & Policies</a>
+        <a id="aboutFooterBtn">About &amp; Legal Notice</a>
         <span>•</span>
         <a href="mailto:pageloom.official@gmail.com">Support</a>
       </div>
-
-      <!-- Replace the href="#" links below with your real social profile URLs -->
       <div class="social-icons" aria-label="Social Media Links">
-        <!-- Instagram -->
         <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram" title="Instagram">
           <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 0 1-1.4-.9c-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.8.1 4.9.3 4.2.6c-.8.3-1.4.7-2.1 1.4C1.4 2.7 1 3.3.7 4.1c-.3.7-.5 1.6-.6 2.8C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.2.3 2.1.6 2.8.3.8.7 1.4 1.4 2.1.7.7 1.3 1.1 2.1 1.4.7.3 1.6.5 2.8.6 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.2-.1 2.1-.3 2.8-.6.8-.3 1.4-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.7.5-1.6.6-2.8.1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.2-.3-2.1-.6-2.8-.3-.8-.7-1.4-1.4-2.1-.7-.7-1.3-1.1-2.1-1.4-.7-.3-1.6-.5-2.8-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
         </a>
-        <!-- YouTube -->
         <a href="https://youtube.com" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube" title="YouTube">
           <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
         </a>
-        <!-- X / Twitter -->
         <a href="https://x.com" target="_blank" rel="noopener" class="social-icon" aria-label="X" title="X">
           <svg viewBox="0 0 24 24"><path d="M18.2 2.25h3.3l-7.2 8.26L22.8 21.75h-6.6l-5.2-6.8-5.9 6.8H1.8l7.7-8.8L1.3 2.25h6.8l4.7 6.2 5.4-6.2zm-1.2 17.5h1.8L7.1 4.15H5.2l11.8 15.6z"/></svg>
         </a>
-        <!-- Telegram -->
         <a href="https://t.me" target="_blank" rel="noopener" class="social-icon" aria-label="Telegram" title="Telegram">
           <svg viewBox="0 0 24 24"><path d="M9.8 15.2l-.4 5.6c.6 0 .8-.2 1.1-.6l2.7-2.6 5.5 4c1 .6 1.7.3 2-.9l3.6-16.8c.3-1.4-.5-2-1.5-1.6L1.7 10.4c-1.4.5-1.4 1.3-.2 1.7l5.4 1.7L19.4 5.9c.6-.4 1.1-.2.7.2L9.8 15.2z"/></svg>
         </a>
-        <!-- LinkedIn -->
         <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
           <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
         </a>
@@ -586,245 +555,395 @@
     </div>
   </footer>
 
-  <!-- MODAL -->
-  <div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this) closeModal()">
+  <div class="modal-overlay" id="modalOverlay">
     <div class="modal-box">
       <div class="modal-header">
         <strong id="modalSub" style="font-size:0.8rem; color:#5B46F6; text-transform:uppercase;"></strong>
-        <button class="close-btn" onclick="closeModal()">✕</button>
+        <button class="close-btn" id="modalCloseBtn">✕</button>
       </div>
-      <h2 id="modalTitle" style="font-size:1.4rem; font-weight:800; margin-bottom:14px;"></h2>
+      <h2 id="modalTitle" style="font-size:1.38rem; font-weight:800; margin-bottom:14px;"></h2>
       <div id="modalContent" style="font-size:0.95rem; font-weight:500; color:#222; line-height:1.7;"></div>
     </div>
   </div>
 
-  <!-- LOAD YOUR SEPARATE BLOGS FILE -->
-  <script src="blogs.js"></script>
-
   <script>
     // =========================================================
-    // STORE PRODUCTS
+    // ONLY EDIT THIS ONE LINE: Paste your Google Sheet ID below
     // =========================================================
-    const PRODUCTS = [
+    const SHEET_ID = "PASTE_YOUR_GOOGLE_SHEET_ID_HERE";
+    const BLOGS_TAB = "blogs";
+    const PRODUCTS_TAB = "products";
+
+    // Helpers
+    const esc = (s = "") => String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+
+    const safeUrl = (url = "") => {
+      const trimmed = String(url).trim();
+      return /^https?:\/\//i.test(trimmed) ? trimmed : "#";
+    };
+
+    const formatBody = (raw = "") => {
+      const t = String(raw).trim();
+      if (!t) return "";
+      if (/<(p|ul|ol|li|strong|em|b|i|br|h[2-4])\b/i.test(t)) {
+        return t
+          .replace(/<script[\s\S]*?<\/script>/gi, "")
+          .replace(/\son\w+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, "");
+      }
+      return t.split(/\n{2,}/).map(p => `<p>${esc(p).replace(/\n/g, "<br>")}</p>`).join("");
+    };
+
+    const slugify = (s = "") => String(s).toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "post";
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [], cell = "", inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i], next = text[i + 1];
+        if (inQuotes) {
+          if (ch === '"' && next === '"') { cell += '"'; i++; }
+          else if (ch === '"') { inQuotes = false; }
+          else { cell += ch; }
+        } else {
+          if (ch === '"') { inQuotes = true; }
+          else if (ch === ",") { row.push(cell); cell = ""; }
+          else if (ch === "\r" && next === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; i++; }
+          else if (ch === "\n" || ch === "\r") { row.push(cell); rows.push(row); row = []; cell = ""; }
+          else { cell += ch; }
+        }
+      }
+      if (cell.length > 0 || row.length > 0) { row.push(cell); rows.push(row); }
+      if (rows.length < 2) return [];
+      const headers = rows[0].map(h => h.trim());
+      return rows.slice(1)
+        .filter(r => r.some(v => v.trim() !== ""))
+        .map(r => {
+          const obj = {};
+          headers.forEach((h, idx) => { if (h) obj[h] = (r[idx] ?? "").trim(); });
+          return obj;
+        });
+    }
+
+    const isLive = (item) => !item.status || item.status.toLowerCase() !== "draft";
+
+    // Starter preview shown until SHEET_ID is pasted (or while offline)
+    const STARTER_PRODUCTS = [
       {
-        category: "Android Games",
-        title: "Retro Arcade: Micro Games Pack",
-        desc: "Android APKs • 4 Offline Games",
-        price: "$4.99 / ₹399",
-        btnText: "GET GAMES ↗",
+        id: "ebook-gandhi",
+        category: "Biography eBook",
+        title: "Mahatma Gandhi: Journey of Truth",
+        desc: "38 Pages • Original Life Story & Timeline",
+        price: "₹79 / $1.99",
+        btnText: "GET eBOOK ↗",
         theme: "card-cyan",
         upiLink: "https://razorpay.com",
         globalLink: "https://payhip.com"
       },
       {
-        category: "Apps & Utilities",
-        title: "School, Fee & Library Toolkit",
-        desc: "Offline App + Management Sheets",
-        price: "$6.99 / ₹599",
-        btnText: "GET APP ↗",
+        id: "ebook-ambedkar",
+        category: "Biography eBook",
+        title: "Dr. B.R. Ambedkar: Maker of Modern Law",
+        desc: "42 Pages • Constitution & Reform Journey",
+        price: "₹79 / $1.99",
+        btnText: "GET eBOOK ↗",
         theme: "card-purple",
         upiLink: "https://razorpay.com",
         globalLink: "https://payhip.com"
       },
       {
-        category: "Study Notes & eBooks",
-        title: "College Exam Study Pack",
-        desc: "120-Page PDF + Quick Cheat Sheets",
-        price: "$2.99 / ₹249",
-        btnText: "GET NOTES ↗",
+        id: "ebook-kalam",
+        category: "Biography eBook",
+        title: "Dr. A.P.J. Abdul Kalam: The People's Scientist",
+        desc: "36 Pages • Aerospace & Leadership Milestones",
+        price: "₹99 / $2.49",
+        btnText: "GET eBOOK ↗",
         theme: "card-yellow",
         upiLink: "https://razorpay.com",
         globalLink: "https://payhip.com"
       },
       {
-        category: "Templates",
-        title: "Creative Templates Bundle",
-        desc: "Resumes, Wedding Cards & Menus",
-        price: "$3.50 / ₹299",
-        btnText: "GET TEMPLATES ↗",
+        id: "capsule-indian-leaders",
+        category: "Study Capsule",
+        title: "Exam Revision Notes: 3 Leaders Pack",
+        desc: "25 Pages • Key Dates, Facts & MCQs",
+        price: "₹49 / $1.49",
+        btnText: "GET PDF ↗",
         theme: "card-coral",
         upiLink: "https://razorpay.com",
         globalLink: "https://payhip.com"
       }
     ];
 
-    function renderStore(list) {
-      const grid = document.getElementById("storeGrid");
-      grid.innerHTML = "";
-      list.forEach(p => {
-        grid.innerHTML += `
-          <div class="cat-card ${p.theme}">
-            <div>
-              <div class="cat-label">${p.category}</div>
-              <h3>${p.title}</h3>
-              <div class="cat-desc">${p.desc}</div>
-            </div>
-            <div class="cat-footer">
-              <div class="cat-price">${p.price}</div>
-              <button class="btn-pill-white" onclick="openBuyModal('${p.title}', '${p.price}', '${p.upiLink}', '${p.globalLink}')">${p.btnText}</button>
-            </div>
-          </div>
-        `;
-      });
-    }
+    const STARTER_BLOGS = [
+      {
+        id: "mahatma-gandhi-early-life",
+        category: "Freedom Struggle",
+        title: "Mahatma Gandhi: From Porbandar Student to Global Icon of Non-Violence",
+        readTime: "6 min read",
+        date: "Dec 2026",
+        excerpt: "A concise factual overview of Mohandas Karamchand Gandhi's early years, legal training in London, and philosophy of peaceful resistance.",
+        body: `<p>Born on October 2, 1869, in Porbandar, Mohandas Karamchand Gandhi grew up in Gujarat before traveling to London to study law.</p>
+               <p>Experiencing discrimination during his legal work in South Africa transformed his sense of justice and shaped his lifelong commitment to non-violent civil resistance (Satyagraha).</p>`
+      },
+      {
+        id: "dr-br-ambedkar-constitution",
+        category: "Social Reformers",
+        title: "Dr. B.R. Ambedkar: Education, Equality & the Indian Constitution",
+        readTime: "6 min read",
+        date: "Dec 2026",
+        excerpt: "How Bhimrao Ramji Ambedkar overcame severe social barriers to earn doctorates abroad and chair the drafting of India's Constitution.",
+        body: `<p>Born on April 14, 1891, in Mhow, Dr. Bhimrao Ramji Ambedkar earned advanced law and economics degrees and chaired the Drafting Committee for the Constitution of India.</p>`
+      },
+      {
+        id: "dr-apj-abdul-kalam-journey",
+        category: "Scientists & Visionaries",
+        title: "Dr. A.P.J. Abdul Kalam: From Rameswaram to the Missile Man of India",
+        readTime: "5 min read",
+        date: "Dec 2026",
+        excerpt: "An original summary of Dr. Kalam's journey through aerospace engineering, DRDO, ISRO, and his tenure as India's 11th President.",
+        body: `<p>Born on October 15, 1931, in Rameswaram, Tamil Nadu, Dr. A.P.J. Abdul Kalam led major Indian aerospace and missile programs and served as the 11th President of India starting in 2002.</p>`
+      }
+    ];
 
-    function filterProducts() {
-      const q = document.getElementById("searchInput").value.toLowerCase();
-      const filtered = PRODUCTS.filter(p =>
-        p.title.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
-        p.desc.toLowerCase().includes(q)
-      );
-      renderStore(filtered);
-    }
-
-    // =========================================================
-    // SCALABLE BLOG ENGINE
-    // =========================================================
-    const ALL_BLOGS = (typeof BLOGS !== "undefined") ? BLOGS : [];
+    let productsList = [...STARTER_PRODUCTS];
+    let blogsList = [...STARTER_BLOGS];
     const BLOGS_PER_PAGE = 6;
     let activeCategory = "All";
-    let searchQuery = "";
+    let blogSearch = "";
+    let storeSearch = "";
     let visibleCount = BLOGS_PER_PAGE;
+
+    function renderStore() {
+      const grid = document.getElementById("storeGrid");
+      const q = storeSearch.toLowerCase();
+      const filtered = productsList.filter(p =>
+        (p.title || "").toLowerCase().includes(q) ||
+        (p.category || "").toLowerCase().includes(q) ||
+        (p.desc || "").toLowerCase().includes(q)
+      );
+      if (filtered.length === 0) {
+        grid.innerHTML = `<p style="font-weight:700; color:#555;">No eBooks match your search.</p>`;
+        return;
+      }
+      grid.innerHTML = filtered.map((p, idx) => `
+        <div class="cat-card ${esc(p.theme || "card-cyan")}">
+          <div>
+            <div class="cat-label">${esc(p.category || "Biography eBook")}</div>
+            <h3>${esc(p.title)}</h3>
+            <div class="cat-desc">${esc(p.desc)}</div>
+          </div>
+          <div class="cat-footer">
+            <div class="cat-price">${esc(p.price)}</div>
+            <button class="btn-pill-white" data-buy-idx="${idx}">${esc(p.btnText || "GET eBOOK ↗")}</button>
+          </div>
+        </div>
+      `).join("");
+      grid.querySelectorAll("[data-buy-idx]").forEach(btn => {
+        btn.addEventListener("click", () => openBuyModal(filtered[Number(btn.dataset.buyIdx)]));
+      });
+    }
 
     function buildFilterTabs() {
       const tabsEl = document.getElementById("blogFilterTabs");
-      const categories = ["All", ...new Set(ALL_BLOGS.map(b => b.category))];
-      tabsEl.innerHTML = "";
-      categories.forEach(cat => {
-        const activeClass = cat === activeCategory ? "active" : "";
-        tabsEl.innerHTML += `<button class="filter-btn ${activeClass}" onclick="selectCategory('${cat}')">${cat}</button>`;
+      const categories = ["All", ...new Set(blogsList.map(b => b.category || "Biographies"))];
+      tabsEl.innerHTML = categories.map(cat => `
+        <button class="filter-btn ${cat === activeCategory ? "active" : ""}" data-cat="${esc(cat)}">${esc(cat)}</button>
+      `).join("");
+      tabsEl.querySelectorAll("[data-cat]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          visibleCount = BLOGS_PER_PAGE;
+          buildFilterTabs();
+          renderBlogs();
+        });
       });
-    }
-
-    function selectCategory(cat) {
-      activeCategory = cat;
-      visibleCount = BLOGS_PER_PAGE;
-      buildFilterTabs();
-      renderBlogs();
-    }
-
-    function handleBlogSearch() {
-      searchQuery = document.getElementById("blogSearchInput").value.toLowerCase();
-      visibleCount = BLOGS_PER_PAGE;
-      renderBlogs();
-    }
-
-    function loadMoreBlogs() {
-      visibleCount += BLOGS_PER_PAGE;
-      renderBlogs();
     }
 
     function renderBlogs() {
       const grid = document.getElementById("blogGrid");
       const loadWrap = document.getElementById("loadMoreWrap");
-
-      const filtered = ALL_BLOGS.filter(b => {
-        const matchCat = (activeCategory === "All" || b.category === activeCategory);
-        const matchSearch = (
-          b.title.toLowerCase().includes(searchQuery) ||
-          b.category.toLowerCase().includes(searchQuery) ||
-          b.body.toLowerCase().includes(searchQuery)
-        );
-        return matchCat && matchSearch;
+      const q = blogSearch.toLowerCase();
+      const filtered = blogsList.filter(b => {
+        const matchCat = activeCategory === "All" || b.category === activeCategory;
+        const matchQ =
+          (b.title || "").toLowerCase().includes(q) ||
+          (b.category || "").toLowerCase().includes(q) ||
+          (b.excerpt || "").toLowerCase().includes(q) ||
+          (b.body || "").toLowerCase().includes(q);
+        return matchCat && matchQ;
       });
-
       if (filtered.length === 0) {
-        grid.innerHTML = `<p style="font-weight:700; color:#555;">No articles found matching your filter.</p>`;
+        grid.innerHTML = `<p style="font-weight:700; color:#555;">No biographies found matching your filter.</p>`;
         loadWrap.innerHTML = "";
         return;
       }
-
       const toShow = filtered.slice(0, visibleCount);
-      grid.innerHTML = "";
-      toShow.forEach(b => {
-        grid.innerHTML += `
-          <div class="blog-card" onclick="openBlogById('${b.id}')">
-            <div>
-              <span class="blog-cat-pill">${b.category}</span>
-              <h3>${b.title}</h3>
-            </div>
-            <div class="blog-meta">${b.readTime} • ${b.date}</div>
+      grid.innerHTML = toShow.map(b => `
+        <div class="blog-card" data-blog-id="${esc(b.id)}">
+          <div>
+            <span class="blog-cat-pill">${esc(b.category || "Biography")}</span>
+            <h3>${esc(b.title)}</h3>
+            ${b.excerpt ? `<p class="blog-excerpt">${esc(b.excerpt)}</p>` : ""}
           </div>
-        `;
+          <div class="blog-meta">${esc(b.readTime || "5 min read")} • ${esc(b.date || "")}</div>
+        </div>
+      `).join("");
+      grid.querySelectorAll("[data-blog-id]").forEach(card => {
+        card.addEventListener("click", () => openBlogById(card.dataset.blogId));
       });
-
       const remaining = filtered.length - toShow.length;
       if (remaining > 0) {
         loadWrap.innerHTML = `
-          <div class="blog-count">Showing ${toShow.length} of ${filtered.length} articles</div>
-          <button class="btn btn-outline" onclick="loadMoreBlogs()">Load More Articles (${remaining} more) ↓</button>
+          <div class="blog-count">Showing ${toShow.length} of ${filtered.length} biographies</div>
+          <button class="btn btn-outline" id="loadMoreBtn">Load More Biographies (${remaining} more) ↓</button>
         `;
+        document.getElementById("loadMoreBtn").addEventListener("click", () => {
+          visibleCount += BLOGS_PER_PAGE;
+          renderBlogs();
+        });
       } else {
-        loadWrap.innerHTML = `<div class="blog-count">Showing all ${filtered.length} articles</div>`;
+        loadWrap.innerHTML = `<div class="blog-count">Showing all ${filtered.length} biographies</div>`;
       }
     }
 
-    // =========================================================
-    // MODALS (BUY, BLOG & ABOUT)
-    // =========================================================
-    function openBuyModal(title, price, upi, global) {
-      document.getElementById("modalSub").innerText = "Instant Digital Download • " + price;
-      document.getElementById("modalTitle").innerText = title;
-      document.getElementById("modalContent").innerHTML = `
-        <p style="margin-bottom:18px;">Choose your preferred payment method to download immediately:</p>
-        <div style="display:flex; flex-direction:column; gap:10px;">
-          <a href="${upi}" target="_blank" class="btn btn-primary">🇮🇳 Pay in India (UPI / GPay / PhonePe)</a>
-          <a href="${global}" target="_blank" class="btn btn-outline">🌍 Pay Globally (Card / PayPal / USD)</a>
-        </div>
-      `;
-      document.getElementById("modalOverlay").classList.add("open");
-    }
-
-    function openAboutModal() {
-      document.getElementById("modalSub").innerText = "About Pageloom";
-      document.getElementById("modalTitle").innerText = "Built for Curious Minds Worldwide";
-      document.getElementById("modalContent").innerHTML = `
-        <p><strong>Pageloom</strong> is an independent digital studio and publication creating practical study notes, eBooks, lightweight utility apps, micro-games, and ready-to-use templates—with zero subscriptions and instant downloads.</p>
-        <p><strong>Instant Digital Delivery:</strong> All products are delivered digitally immediately after checkout via Razorpay (India UPI/Cards) or Payhip (Global Cards/PayPal).</p>
-        <p><strong>Refund Policy:</strong> Because digital files are accessible immediately upon purchase, all sales are final. If you face any download issue or receive a corrupted file, email us within 7 days and we will resolve it right away.</p>
-        <p><strong>Contact & Support:</strong> <a href="mailto:pageloom.official@gmail.com" style="color:#5B46F6; font-weight:700;">pageloom.official@gmail.com</a></p>
-      `;
-      document.getElementById("modalOverlay").classList.add("open");
-    }
-
-    function openBlogById(id) {
-      const b = ALL_BLOGS.find(item => item.id === id);
-      if (!b) return;
-      history.replaceState(null, "", "#blog-" + b.id);
-      document.getElementById("modalSub").innerText = `${b.category} • ${b.readTime} • ${b.date}`;
-      document.getElementById("modalTitle").innerText = b.title;
-      document.getElementById("modalContent").innerHTML = `
-        ${b.body}
-        <div class="share-bar">
-          <button class="btn btn-outline" style="padding:8px 14px; font-size:0.8rem;" onclick="copyBlogLink(this)">🔗 Copy Shareable Link</button>
-        </div>
-      `;
-      document.getElementById("modalOverlay").classList.add("open");
-    }
-
-    function copyBlogLink(btn) {
-      navigator.clipboard.writeText(window.location.href);
-      btn.innerText = "✓ Link Copied!";
-      setTimeout(() => { btn.innerText = "🔗 Copy Shareable Link"; }, 2000);
-    }
-
-    function closeModal() {
-      document.getElementById("modalOverlay").classList.remove("open");
+    const modalOverlay = document.getElementById("modalOverlay");
+    const openModal = (sub, title, html) => {
+      document.getElementById("modalSub").textContent = sub;
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalContent").innerHTML = html;
+      modalOverlay.classList.add("open");
+    };
+    const closeModal = () => {
+      modalOverlay.classList.remove("open");
       if (window.location.hash.startsWith("#blog-")) {
         history.replaceState(null, "", window.location.pathname);
       }
+    };
+
+    function openBuyModal(item) {
+      openModal(
+        `Instant PDF Download • ${item.price || ""}`,
+        item.title || "Digital eBook",
+        `<p>Choose your preferred payment method to download immediately:</p>
+         <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+           <a href="${esc(safeUrl(item.upiLink))}" target="_blank" rel="noopener" class="btn btn-primary">Pay in India (UPI / GPay / PhonePe)</a>
+           <a href="${esc(safeUrl(item.globalLink))}" target="_blank" rel="noopener" class="btn btn-outline">Pay Globally (Card / PayPal / USD)</a>
+         </div>`
+      );
     }
 
-    // Initialize Site
-    renderStore(PRODUCTS);
+    function openAboutModal() {
+      openModal(
+        "About Pageloom",
+        "Independent Educational Biographies & eBooks",
+        `<p><strong>Pageloom</strong> publishes original, concise biographies and study-ready eBooks on India's freedom fighters, social reformers, and scientists—written for students, exam aspirants, and global readers.</p>
+         <p><strong>Editorial &amp; Rights Notice:</strong> All biographies on Pageloom are written independently in original language based on publicly established historical facts. No third-party copyrighted book text is reproduced.</p>
+         <p><strong>Delivery &amp; Refunds:</strong> Paid PDFs are delivered digitally via Razorpay (India) or Payhip (Global). Because digital files are accessible immediately upon purchase, sales are final; email us within 7 days if you face any download issue.</p>
+         <p><strong>Support:</strong> <a href="mailto:pageloom.official@gmail.com" style="color:#5B46F6; font-weight:700;">pageloom.official@gmail.com</a></p>`
+      );
+    }
+
+    function openBlogById(id) {
+      const b = blogsList.find(item => item.id === id);
+      if (!b) return;
+      history.replaceState(null, "", "#blog-" + encodeURIComponent(b.id));
+      openModal(
+        `${b.category || "Biography"} • ${b.readTime || "5 min read"} • ${b.date || ""}`,
+        b.title,
+        `${formatBody(b.body)}
+         <div class="share-bar">
+           <button class="btn btn-outline" id="copyLinkBtn" style="padding:8px 14px; font-size:0.8rem;">Copy Shareable Link</button>
+         </div>`
+      );
+      document.getElementById("copyLinkBtn").addEventListener("click", (e) => {
+        navigator.clipboard?.writeText(window.location.href);
+        e.target.textContent = "Link Copied!";
+        setTimeout(() => { e.target.textContent = "Copy Shareable Link"; }, 2000);
+      });
+    }
+
+    document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
+    modalOverlay.addEventListener("click", (e) => { if (e.target === modalOverlay) closeModal(); });
+    document.getElementById("aboutNavBtn").addEventListener("click", openAboutModal);
+    document.getElementById("aboutFooterBtn").addEventListener("click", openAboutModal);
+    document.getElementById("featuredBuyBtn").addEventListener("click", () => openBuyModal({
+      title: "Icons of Modern India: 3-in-1 Biography Bundle",
+      price: "₹199 / $3.99",
+      upiLink: "https://razorpay.com",
+      globalLink: "https://payhip.com"
+    }));
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      storeSearch = e.target.value;
+      renderStore();
+    });
+    document.getElementById("blogSearchInput").addEventListener("input", (e) => {
+      blogSearch = e.target.value;
+      visibleCount = BLOGS_PER_PAGE;
+      renderBlogs();
+    });
+
+    // Instant initial render
+    renderStore();
     buildFilterTabs();
     renderBlogs();
 
-    if (window.location.hash.startsWith("#blog-")) {
-      const sharedId = window.location.hash.replace("#blog-", "");
-      openBlogById(sharedId);
+    // Fetch live data from Google Sheets (no Firebase, no API key)
+    async function loadFromGoogleSheets() {
+      const badge = document.getElementById("syncStatus");
+      if (!SHEET_ID || SHEET_ID.startsWith("PASTE_")) {
+        badge.textContent = "Starter Preview (Add Sheet ID)";
+        return;
+      }
+
+      const csvUrl = (tab) =>
+        `https://docs.google.com/spreadsheets/d/${encodeURIComponent(SHEET_ID)}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(tab)}`;
+
+      try {
+        const [blogRes, prodRes] = await Promise.all([
+          fetch(csvUrl(BLOGS_TAB)),
+          fetch(csvUrl(PRODUCTS_TAB))
+        ]);
+        if (!blogRes.ok || !prodRes.ok) throw new Error("Sheet not accessible");
+
+        const [blogCsv, prodCsv] = await Promise.all([blogRes.text(), prodRes.text()]);
+
+        const liveBlogs = parseCSV(blogCsv)
+          .filter(b => b.title && isLive(b))
+          .map(b => ({ ...b, id: b.id || slugify(b.title) }))
+          .reverse(); // Newest row at bottom of Sheet appears first
+
+        const liveProducts = parseCSV(prodCsv)
+          .filter(p => p.title && isLive(p))
+          .map(p => ({ ...p, id: p.id || slugify(p.title) }));
+
+        if (liveBlogs.length > 0) {
+          blogsList = liveBlogs;
+          buildFilterTabs();
+          renderBlogs();
+        }
+        if (liveProducts.length > 0) {
+          productsList = liveProducts;
+          renderStore();
+        }
+
+        badge.textContent = "Synced with Google Sheets";
+        badge.classList.remove("offline");
+
+        if (window.location.hash.startsWith("#blog-")) {
+          openBlogById(decodeURIComponent(window.location.hash.replace("#blog-", "")));
+        }
+      } catch (err) {
+        console.warn("Google Sheets sync issue:", err);
+        badge.textContent = "Sheet Sync Failed (Using Preview)";
+      }
     }
+
+    loadFromGoogleSheets();
   </script>
 </body>
 </html>
